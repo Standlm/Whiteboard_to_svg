@@ -53,3 +53,16 @@ Every capture replaces these files in `outputs/`:
 | `drawing_waypoints.csv` | Waypoints with stroke ID, pen state, and X/Y/Z coordinates. |
 
 The program generates paths. Running them on a robot requires a separate controller and calibration.
+
+
+## Testing it in the simulation:
+cd /local/standlm/robotarm
+pixi run ros2 launch ur_moveit_py move_arm.launch.py
+
+
+
+
+## in another window:
+ros2 node list
+ros2 control list_controllers
+ros2 topic echo /joint_states --once
